@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>WHOAMI — ONE-NETWORK</title><link rel="stylesheet" href="style.css">
+<style>
+.whero{padding:100px 12% 75px;border-bottom:1px solid #292929}
+.whero h1{font-size:clamp(65px,13vw,145px);letter-spacing:-.09em;margin:45px 0 20px}
+.whero h1 span{color:#777}.lead{font-size:clamp(17px,2vw,22px);color:#aaa;line-height:1.8;max-width:700px}
+.wgrid{padding:70px 12%;display:grid;grid-template-columns:1fr 1fr;gap:45px}
+.wblock{border-top:1px solid #333;padding-top:20px}.wblock h2,.wprojects h2{font-size:11px;letter-spacing:2px;color:#888}
+.wblock p{color:#aaa;line-height:1.9;font-size:14px}
+.wprojects{padding:0 12% 85px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.wcard{border:1px solid #292929;padding:25px}.wcard b{font-size:26px}.wcard p{font-size:12px;color:#999}
+.back{display:inline-block;margin-top:25px;border-bottom:1px solid #777;padding-bottom:9px;font-size:10px;letter-spacing:2px}
+[dir=rtl] .whero,[dir=rtl] .wgrid,[dir=rtl] .wprojects{text-align:right}
+@media(max-width:650px){.whero{padding:75px 7%}.wgrid{padding:55px 7%;grid-template-columns:1fr}.wprojects{padding:0 7% 65px}.cards{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header class="topbar">
+<a class="brand" href="index.html"><span class="brand-mark">1</span><span>ONE-NETWORK</span></a>
+<nav><a href="index.html#projects" data-i="projects">Projects</a><a href="index.html#about" data-i="about">About</a><a href="howami.html" data-i="whoami">WHOAMI</a></nav>
+<select id="language" aria-label="Language"><option value="en">EN</option><option value="ar">AR</option><option value="ru">RU</option></select>
+</header>
+<main>
+<section class="whero">
+<div class="eyebrow"><span></span><span data-i="eyebrow">THE IDENTITY BEHIND THE NETWORK</span></div>
+<h1>WHO<span>AMI?</span></h1>
+<p class="lead" data-i="lead">ONE-NETWORK is an independent digital network bringing distinct projects together under one shared identity.</p>
+<a class="back" href="index.html" data-i="back">← BACK TO NETWORK</a>
+</section>
+<section class="wgrid">
+<div class="wblock"><h2 data-i="identityTitle">OUR IDENTITY</h2><p data-i="identity">ONE-NETWORK brings independent digital projects together. Each project keeps its own character, audience and purpose.</p></div>
+<div class="wblock"><h2 data-i="visionTitle">OUR VISION</h2><p data-i="vision">To connect ideas, create useful digital experiences and give every project room to grow.</p></div>
+<div class="wblock"><h2 data-i="creatorTitle">CREATED BY</h2><p data-i="creator">ONE-NETWORK was founded and is developed by ZERO.</p></div>
+<div class="wblock"><h2 data-i="structureTitle">ONE NETWORK. DISTINCT PROJECTS.</h2><p data-i="structure">One shared network. Independent projects. A common direction.</p></div>
+</section>
+<section class="wprojects"><h2 data-i="projectsTitle">PART OF THE NETWORK</h2>
+<div class="cards">
+<a class="wcard" href="https://akaza1213428-gif.github.io/unknown/" target="_blank" rel="noopener"><b>UNKNOWN</b><p data-i="unknown">THE HUMAN ARCHIVE</p></a>
+<a class="wcard" href="https://akaza1213428-gif.github.io/now/" target="_blank" rel="noopener"><b>NOW</b><p data-i="now">NEWS PLATFORM</p></a>
+</div></section>
+</main>
+<footer><a class="brand" href="index.html"><span class="brand-mark">1</span><span>ONE-NETWORK</span></a><span>© 2026 ONE-NETWORK</span><span data-i="footer">CREATED BY ZERO · BUILT TO CONNECT IDEAS.</span></footer>
+<script>
+const words={
+en:{projects:"Projects",about:"About",whoami:"WHOAMI",eyebrow:"THE IDENTITY BEHIND THE NETWORK",lead:"ONE-NETWORK is an independent digital network bringing distinct projects together under one shared identity.",back:"← BACK TO NETWORK",identityTitle:"OUR IDENTITY",identity:"ONE-NETWORK brings independent digital projects together. Each project keeps its own character, audience and purpose.",visionTitle:"OUR VISION",vision:"To connect ideas, create useful digital experiences and give every project room to grow.",creatorTitle:"CREATED BY",creator:"ONE-NETWORK was founded and is developed by ZERO.",structureTitle:"ONE NETWORK. DISTINCT PROJECTS.",structure:"One shared network. Independent projects. A common direction.",projectsTitle:"PART OF THE NETWORK",unknown:"THE HUMAN ARCHIVE",now:"NEWS PLATFORM",footer:"CREATED BY ZERO · BUILT TO CONNECT IDEAS."},
+ar:{projects:"المشاريع",about:"عن الشبكة",whoami:"من نحن",eyebrow:"الهوية وراء الشبكة",lead:"ONE-NETWORK شبكة رقمية مستقلة تجمع مشاريع متنوعة تحت هوية واحدة.",back:"العودة إلى الشبكة ←",identityTitle:"هويتنا",identity:"تجمع ONE-NETWORK مشاريع رقمية مستقلة، ويحتفظ كل مشروع بطابعه وجمهوره وهدفه الخاص.",visionTitle:"رؤيتنا",vision:"ربط الأفكار وصناعة تجارب رقمية مفيدة ومنح كل مشروع مساحة للنمو.",creatorTitle:"تأسست بواسطة",creator:"أسس ZERO شبكة ONE-NETWORK ويواصل تطويرها.",structureTitle:"شبكة واحدة. مشاريع مستقلة.",structure:"شبكة واحدة تجمع مشاريع مستقلة تحت اتجاه مشترك.",projectsTitle:"من مشاريع الشبكة",unknown:"الأرشيف الإنساني",now:"منصة أخبار",footer:"تأسست بواسطة ZERO · صُنعت لربط الأفكار."},
+ru:{projects:"Проекты",about:"О сети",whoami:"КТО МЫ",eyebrow:"ИДЕНТИЧНОСТЬ СЕТИ",lead:"ONE-NETWORK — независимая цифровая сеть, объединяющая разные проекты под одной идентичностью.",back:"← НАЗАД К СЕТИ",identityTitle:"НАША ИДЕНТИЧНОСТЬ",identity:"ONE-NETWORK объединяет независимые цифровые проекты. Каждый сохраняет свой характер, аудиторию и цель.",visionTitle:"НАШЕ ВИДЕНИЕ",vision:"Объединять идеи, создавать полезные цифровые продукты и давать каждому проекту пространство для роста.",creatorTitle:"СОЗДАТЕЛЬ",creator:"Сеть ONE-NETWORK основана и развивается ZERO.",structureTitle:"ОДНА СЕТЬ. РАЗНЫЕ ПРОЕКТЫ.",structure:"Единая сеть, независимые проекты и общее направление.",projectsTitle:"ЧАСТЬ СЕТИ",unknown:"ЧЕЛОВЕЧЕСКИЙ АРХИВ",now:"НОВОСТНАЯ ПЛАТФОРМА",footer:"СОЗДАНА ZERO · ОБЪЕДИНЯЕМ ИДЕИ."}
+};
+const selector=document.getElementById("language");
+function setLanguage(lang){const t=words[lang]||words.en;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-i]").forEach(el=>{const k=el.dataset.i;if(t[k])el.textContent=t[k]});selector.value=lang}
+selector.addEventListener("change",e=>setLanguage(e.target.value));setLanguage("en");
+</script></body></html>
