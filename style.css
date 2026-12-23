@@ -9,3 +9,10 @@
 .now-logo span{color:#9db8ff}
 .now-card:hover .now-visual{background:radial-gradient(ellipse at 50% 45%,#30415f 0%,#111722 55%,#090c12 100%)}
 .projects .project-card+.project-card{margin-top:22px}
+
+
+/* VOID project card */
+.void-visual{background:radial-gradient(ellipse at 50% 45%,#302344 0%,#171020 48%,#0b0910 100%)}
+.void-logo{font-size:clamp(75px,13vw,145px);font-weight:900;letter-spacing:-9px;color:#f5f2fa}
+.void-logo span{color:#b89bff}
+.void-card:hover .void-visual{background:radial-gradient(ellipse at 50% 45%,#493363 0%,#1b1227 55%,#0b0910 100%)}
